@@ -7,7 +7,7 @@ Kjo depo mban paketat e instalimit të programit Financa+ për Windows.
 Versioni i fundit: **0.1.33**
 
 - Paketa: [Financa-Plus-0.1.33.zip](https://github.com/blerimmorina-ship-it/financa-plus-perditesimet/raw/main/instalimi/Financa-Plus-0.1.33.zip) (25,0 MB)
-- SHA-256: `95842b71ea7a0e6e59c2e6627d93e5e85fa8a59d48212677a6a2fd57317cb79a`
+- SHA-256: `71d92ee324f0d39ba494c7f923a5e84d90717afdb478591161d77567b2c663cc`
 
 ## Instalimi
 
