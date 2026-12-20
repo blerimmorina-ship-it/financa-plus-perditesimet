@@ -4,10 +4,10 @@ Kjo depo mban paketën e instalimit të programit për Windows dhe skedarët e p
 
 ## Shkarkimi
 
-Versioni i fundit: **0.1.69**
+Versioni i fundit: **0.1.70**
 
-- Paketa: [Financa-Plus-0.1.69.zip](https://github.com/blerimmorina-ship-it/financa-plus-perditesimet/raw/main/instalimi/Financa-Plus-0.1.69.zip) (29,1 MB)
-- SHA-256: `ef131c596db4bac53cb424e46defc2105f87ad6dbdc6880aec728156977a3e2a`
+- Paketa: [Financa-Plus-0.1.70.zip](https://github.com/blerimmorina-ship-it/financa-plus-perditesimet/raw/main/instalimi/Financa-Plus-0.1.70.zip) (29,3 MB)
+- SHA-256: `ee7517ab9218336b7f7c3fed2dda5e9fb4d5487d51c8fe3a8def5c7044464c52`
 
 ## Instalimi
 
